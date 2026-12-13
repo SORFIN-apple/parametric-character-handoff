@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "description": "Unified data-driven registry of all runtime character customization parameters, MetaHuman morph targets, skins, grooms, dependencies, and presets. Add new morphs, skins, grooms, or presets here without changing C++ code.",
+  "wound_anchor_map": "CharacterLab/MetaHuman/Textures/WoundBoneUVAnchors.json",
+  "body_visibility_zone_map": "CharacterLab/MetaHuman/Textures/BodyVisibilityZones.bin",
+  "meshes": {
+    "body": "/Game/CharacterLab/MetaHuman/SKM_ParametricBody.SKM_ParametricBody",
+    "body_clothed": "/Game/CharacterLab/MetaHuman/SKM_ParametricBody_Clothed.SKM_ParametricBody_Clothed",
+    "face": "/Game/CharacterLab/MetaHuman/SKM_ParametricFace.SKM_ParametricFace"
+  },
+  "cloudy_eye_materials": {
+    "eyeLeft_shader_shader": "/Game/CharacterLab/MetaHuman/Materials/MI_SKM_ParametricFace_eyeLeft_Cloudy.MI_SKM_ParametricFace_eyeLeft_Cloudy",
+    "eyeRight_shader_shader": "/Game/CharacterLab/MetaHuman/Materials/MI_SKM_ParametricFace_eyeRight_Cloudy.MI_SKM_ParametricFace_eyeRight_Cloudy"
+  },
+  "face_bases": [
+    { "id": "iron",  "morph": "anatomy_iron",  "label": "Тор · широкая челюсть",          "description": "Крупная европейская мужская база с широкой нижней челюстью.",       "gender_hint": "male" },
+    { "id": "ash",   "morph": "anatomy_ash",   "label": "Освин · резкий зрелый профиль",  "description": "Зрелая мужская база с выраженным носом и впалыми щеками.",          "gender_hint": "male" },
+    { "id": "cedar", "morph": "anatomy_cedar", "label": "Самир · высокие скулы",          "description": "Мужская база с высокими скулами и чётким контуром губ.",            "gender_hint": "male" },
+    { "id": "reed",  "morph": "anatomy_reed",  "label": "Кенан · восточноазиатский",      "description": "Восточноазиатская мужская база с мягким овалом лица и разрезом глаз.", "gender_hint": "male" },
+    { "id": "lark",  "morph": "anatomy_lark",  "label": "Элин · молодой женский контур",  "description": "Молодая женская база с узкой челюстью и мягким подбородком.",       "gender_hint": "female" },
+    { "id": "rowan", "morph": "anatomy_rowan", "label": "Маура · зрелый женский контур",  "description": "Зрелая женская база с мягкими скулами и выразительной линией лица.", "gender_hint": "female" }
+  ],
+  "skins": [
+    {
+      "id": "fair",
+      "label": "Светлая",
+      "description": "Светлая кожа северного типа с ровным тоном.",
+      "weathering_face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_fair_head_shader_shader_Weathering.MI_Skin_fair_head_shader_shader_Weathering",
+      "face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_fair_head_shader_shader.MI_Skin_fair_head_shader_shader",
+      "weathering_body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_fair_Weathering.MI_BodySkin_fair_Weathering",
+      "body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_fair.MI_BodySkin_fair"
+    },
+    {
+      "id": "freckles",
+      "label": "С веснушками",
+      "description": "Светлая кожа с естественными веснушками на лице и переносице.",
+      "weathering_face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_freckles_head_shader_shader_Weathering.MI_Skin_freckles_head_shader_shader_Weathering",
+      "face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_freckles_head_shader_shader.MI_Skin_freckles_head_shader_shader",
+      "weathering_body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_freckles_Weathering.MI_BodySkin_freckles_Weathering",
+      "body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_freckles.MI_BodySkin_freckles"
+    },
+    {
+      "id": "weathered",
+      "label": "Обветренная / зрелая",
+      "description": "Зрелая фактурная кожа с выраженными порами и следами ветра.",
+      "weathering_face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_weathered_head_shader_shader_Weathering.MI_Skin_weathered_head_shader_shader_Weathering",
+      "face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_weathered_head_shader_shader.MI_Skin_weathered_head_shader_shader",
+      "weathering_body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_weathered_Weathering.MI_BodySkin_weathered_Weathering",
+      "body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_weathered.MI_BodySkin_weathered"
+    },
+    {
+      "id": "olive",
+      "label": "Смуглая (оливковая)",
+      "description": "Тёплая южноевропейская / средиземноморская кожа.",
+      "weathering_face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_olive_head_shader_shader_Weathering.MI_Skin_olive_head_shader_shader_Weathering",
+      "face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_olive_head_shader_shader.MI_Skin_olive_head_shader_shader",
+      "weathering_body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_olive_Weathering.MI_BodySkin_olive_Weathering",
+      "body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_olive.MI_BodySkin_olive"
+    },
+    {
+      "id": "brown",
+      "label": "Коричневая",
+      "description": "Насыщенный коричневый оттенок кожи с согласованным телом.",
+      "weathering_face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_brown_head_shader_shader_Weathering.MI_Skin_brown_head_shader_shader_Weathering",
+      "face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_brown_head_shader_shader.MI_Skin_brown_head_shader_shader",
+      "weathering_body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_brown_Weathering.MI_BodySkin_brown_Weathering",
+      "body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_brown.MI_BodySkin_brown"
+    },
+    {
+      "id": "dark",
+      "label": "Тёмная",
+      "description": "Глубокий тёмный оттенок кожи с согласованным телом.",
+      "weathering_face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_dark_head_shader_shader_Weathering.MI_Skin_dark_head_shader_shader_Weathering",
+      "face_material": "/Game/CharacterLab/MetaHuman/Skins/MI_Skin_dark_head_shader_shader.MI_Skin_dark_head_shader_shader",
+      "weathering_body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_dark_Weathering.MI_BodySkin_dark_Weathering",
+      "body_material": "/Game/CharacterLab/MetaHuman/Skins/MI_BodySkin_dark.MI_BodySkin_dark"
+    }
+  ],
+  "grooms": {
+    "hair": [
+      { "id": "none",            "label": "Без волос (лысый)",          "groom": "", "binding": "" },
+      { "id": "short_messy",     "label": "Короткая небрежная",         "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_short_messy.GA_hair_short_messy",                                                     "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_short_messy.GB_hair_short_messy",         "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_Messy/Hair_S_Messy_baked.Hair_S_Messy_baked" },
+      { "id": "layered_mid",     "label": "Средняя слоями",             "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_layered_mid.GA_hair_layered_mid",                                                     "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_layered_mid.GB_hair_layered_mid",         "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_M_Layered/Hair_M_Layered_baked.Hair_M_Layered_baked" },
+      { "id": "long_straight",   "label": "Длинные прямые",             "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_long_straight.GA_hair_long_straight",                                                 "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_long_straight.GB_hair_long_straight",     "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_L_Straight/Hair_L_Straight_baked.Hair_L_Straight_baked" },
+      { "id": "messy_clumps",    "label": "Длинные растрёпанные",       "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_messy_clumps.GA_hair_messy_clumps",                                                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_messy_clumps.GB_hair_messy_clumps",       "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_M_Layered/Hair_M_Layered_baked.Hair_M_Layered_baked" },
+      { "id": "updo",            "label": "Высокий пучок",              "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_updo.GA_hair_updo",                                                                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_updo.GB_hair_updo",                       "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_Updo/Hair_S_Updo_baked.Hair_S_Updo_baked" },
+      { "id": "updo_buns",       "label": "Два узла",                   "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_updo_buns.GA_hair_updo_buns",                                                         "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_updo_buns.GB_hair_updo_buns",             "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_Updo/Hair_S_Updo_baked.Hair_S_Updo_baked" },
+      { "id": "updo_braids",     "label": "Укладка с косами",           "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_updo_braids.GA_hair_updo_braids",                                                     "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_updo_braids.GB_hair_updo_braids" },
+      { "id": "low_ponytail",    "label": "Низкий хвост",               "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_low_ponytail.GA_hair_low_ponytail",                                                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_low_ponytail.GB_hair_low_ponytail",       "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_Updo/Hair_S_Updo_baked.Hair_S_Updo_baked" },
+      { "id": "bob_straight",    "label": "Прямое каре (паж)",          "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_bob_straight.GA_hair_bob_straight",                                                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_bob_straight.GB_hair_bob_straight",       "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_M_BobStraight/Hair_M_BobStraight_baked.Hair_M_BobStraight_baked" },
+      { "id": "bob_messy",       "label": "Небрежное каре",             "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_bob_messy.GA_hair_bob_messy",                                                         "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_bob_messy.GB_hair_bob_messy",             "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_BobLayered/Hair_S_BobLayered_baked.Hair_S_BobLayered_baked" },
+      { "id": "bob_curly",       "label": "Вьющееся каре",              "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_bob_curly.GA_hair_bob_curly",                                                         "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_bob_curly.GB_hair_bob_curly",             "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_BobLayered/Hair_S_BobLayered_baked.Hair_S_BobLayered_baked" },
+      { "id": "bob_layered",     "label": "Короткое каре (под горшок)", "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_bob_layered.GA_hair_bob_layered",                                                     "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_bob_layered.GB_hair_bob_layered",         "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_BobLayered/Hair_S_BobLayered_baked.Hair_S_BobLayered_baked" },
+      { "id": "slick_back",      "label": "Гладкий зачёс назад",        "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_slick_back.GA_hair_slick_back",                                                       "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_slick_back.GB_hair_slick_back",           "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_Messy/Hair_S_Messy_baked.Hair_S_Messy_baked" },
+      { "id": "recede_messy",    "label": "С залысинами",               "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_RecedeMessy/Hair_S_RecedeMessy.Hair_S_RecedeMessy",          "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_recede_messy.GB_hair_recede_messy" },
+      { "id": "hair_loss",       "label": "Тонзура (облысение)",        "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_HairLoss/Hair_S_HairLoss.Hair_S_HairLoss",                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_hair_loss.GB_hair_hair_loss",             "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_HairLoss/Hair_S_HairLoss_baked.Hair_S_HairLoss_baked" },
+      { "id": "balding_stubble", "label": "Бритая со щетиной",          "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_BaldingStubble/Hair_S_BaldingStubble.Hair_S_BaldingStubble", "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_balding_stubble.GB_hair_balding_stubble", "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_BaldingStubble/Hair_S_BaldingStubble_baked.Hair_S_BaldingStubble_baked" },
+      { "id": "buzz_cut",        "label": "Короткий ёжик",              "groom": "/Game/CharacterLab/MetaHuman/Grooms/GA_hair_buzz_cut.GA_hair_buzz_cut",                                                           "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_buzz_cut.GB_hair_buzz_cut",             "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_BuzzCut/Hair_S_BuzzCut_baked.Hair_S_BuzzCut_baked" },
+      { "id": "afro_curly",      "label": "Густые кудри",               "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_L_AfroCurly/Hair_L_AfroCurly.Hair_L_AfroCurly",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_afro_curly.GB_hair_afro_curly",           "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_L_AfroCurly/Hair_L_AfroCurly_baked.Hair_L_AfroCurly_baked" },
+      { "id": "twisted_braids",  "label": "Плетёные жгуты",             "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_M_TwistedBraids/Hair_M_TwistedBraids.Hair_M_TwistedBraids",    "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_twisted_braids.GB_hair_twisted_braids",   "baked_texture": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_M_TwistedBraids/Hair_M_TwistedBraids_baked.Hair_M_TwistedBraids_baked" },
+      { "id": "cornrows",        "label": "Тугие косички",              "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Hair/Hair_S_Cornrows/Hair_S_Cornrows.Hair_S_Cornrows",                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_hair_cornrows.GB_hair_cornrows" }
+    ],
+    "beard": [
+      { "id": "none",            "label": "Без бороды",           "groom": "", "binding": "" },
+      { "id": "stubble_short",   "label": "Короткая щетина",      "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_S_Stubble/Beard_S_Stubble.Beard_S_Stubble",          "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_stubble_short.GB_beard_stubble_short" },
+      { "id": "stubble_med",     "label": "Средняя щетина",       "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_M_Stubble/Beard_M_Stubble.Beard_M_Stubble",          "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_stubble_med.GB_beard_stubble_med" },
+      { "id": "uneven",          "label": "Клочковатая борода",   "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_S_Uneven/Beard_S_Uneven.Beard_S_Uneven",             "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_uneven.GB_beard_uneven" },
+      { "id": "full_short",      "label": "Аккуратная борода",    "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_S_Full/Beard_S_Full.Beard_S_Full",                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_full_short.GB_beard_full_short" },
+      { "id": "curly_med",       "label": "Вьющаяся борода",      "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_M_Curly/Beard_M_Curly.Beard_M_Curly",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_curly_med.GB_beard_curly_med" },
+      { "id": "full_long",       "label": "Длинная полная",       "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_L_Full/Beard_L_Full.Beard_L_Full",                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_full_long.GB_beard_full_long" },
+      { "id": "messy_long",      "label": "Длинная взъерошенная", "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_L_Messy/Beard_L_Messy.Beard_L_Messy",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_messy_long.GB_beard_messy_long" },
+      { "id": "mutton_chops",    "label": "Бакенбарды",           "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Beard_M_MuttonChops/Beard_M_MuttonChops.Beard_M_MuttonChops", "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_mutton_chops.GB_beard_mutton_chops" },
+      { "id": "goatee_pointed",  "label": "Острая бородка знати", "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Goatee_M_Pointed/Goatee_M_Pointed.Goatee_M_Pointed",       "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_goatee_pointed.GB_beard_goatee_pointed" },
+      { "id": "goatee_wavy",     "label": "Волнистая бородка",    "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Goatee_L_Wavy/Goatee_L_Wavy.Goatee_L_Wavy",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_goatee_wavy.GB_beard_goatee_wavy" },
+      { "id": "goatee_scraggly", "label": "Козлиная бородка",     "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Beards/Goatee_L_Scraggly/Goatee_L_Scraggly.Goatee_L_Scraggly",    "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_beard_goatee_scraggly.GB_beard_goatee_scraggly" }
+    ],
+    "mustache": [
+      { "id": "none",      "label": "Без усов",          "groom": "", "binding": "" },
+      { "id": "stubble",   "label": "Лёгкие усы-щетина", "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_M_Stubble/Mustache_M_Stubble.Mustache_M_Stubble",       "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_stubble.GB_mustache_stubble" },
+      { "id": "full",      "label": "Густые усы",        "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_L_Full/Mustache_L_Full.Mustache_L_Full",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_full.GB_mustache_full" },
+      { "id": "messy",     "label": "Небрежные усы",     "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_L_Messy/Mustache_L_Messy.Mustache_L_Messy",             "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_messy.GB_mustache_messy" },
+      { "id": "wavy",      "label": "Волнистые усы",     "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_L_Wavy/Mustache_L_Wavy.Mustache_L_Wavy",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_wavy.GB_mustache_wavy" },
+      { "id": "scraggly",  "label": "Растрёпанные усы",  "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_L_Scraggly/Mustache_L_Scraggly.Mustache_L_Scraggly",    "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_scraggly.GB_mustache_scraggly" },
+      { "id": "horseshoe", "label": "Усы подковой",      "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_S_Horseshoe/Mustache_S_Horseshoe.Mustache_S_Horseshoe", "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_horseshoe.GB_mustache_horseshoe" },
+      { "id": "handlebar", "label": "Закрученные усы",   "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Mustaches/Mustache_L_Handlebar/Mustache_L_Handlebar.Mustache_L_Handlebar", "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_mustache_handlebar.GB_mustache_handlebar" }
+    ],
+    "eyebrows": [
+      { "id": "none",        "label": "Без бровей",       "groom": "", "binding": "" },
+      { "id": "natural",     "label": "Естественные",     "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_M_Natural/Eyebrows_M_Natural.Eyebrows_M_Natural",          "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyebrows_natural.GB_eyebrows_natural" },
+      { "id": "thick",       "label": "Густые",           "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_M_Thick/Eyebrows_M_Thick.Eyebrows_M_Thick",                "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyebrows_thick.GB_eyebrows_thick" },
+      { "id": "fine",        "label": "Тонкие",           "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_M_Fine/Eyebrows_M_Fine.Eyebrows_M_Fine",                   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyebrows_fine.GB_eyebrows_fine" },
+      { "id": "unruly",      "label": "Взъерошенные",     "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_M_Unruly/Eyebrows_M_Unruly.Eyebrows_M_Unruly",             "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyebrows_unruly.GB_eyebrows_unruly" },
+      { "id": "slight_arch", "label": "С мягким изгибом", "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyebrows/Eyebrows_M_SlightArch/Eyebrows_M_SlightArch.Eyebrows_M_SlightArch", "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyebrows_slight_arch.GB_eyebrows_slight_arch" }
+    ],
+    "eyelashes": [
+      { "id": "none",        "label": "Без ресниц",   "groom": "", "binding": "" },
+      { "id": "fine",        "label": "Естественные", "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyelashes/Eyelashes_S_Fine/Eyelashes_S_Fine.Eyelashes_S_Fine",                      "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyelashes_fine.GB_eyelashes_fine" },
+      { "id": "slight_curl", "label": "Длинные",      "groom": "/MetaHumanCharacter/Optional/Grooms/GroomAssets/Eyelashes/Eyelashes_L_SlightCurl/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",   "binding": "/Game/CharacterLab/MetaHuman/Grooms/GB_eyelashes_slight_curl.GB_eyelashes_slight_curl" }
+    ]
+  },
+  "parameters": [
+    { "id": "height",          "label": "Рост",              "description": "Общий рост персонажа (масштабирует актора, капсулу и скорость шага в диапазоне 90%–110%).", "category": "Body", "target": "ActorScale", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01, "dependencies": ["capsule_scale", "movement_speed"] },
+    { "id": "body_sex",        "label": "Силуэт (Ж ↔ М)",    "description": "Плавный морф силуэта тела: -1.0 женский, +1.0 мужской. Синхронизирован со швом шеи и нижним бельём.", "category": "Body", "target": "BodyMorph", "morph_pos": "body_sex_pos", "morph_neg": "body_sex_neg", "min": -1.0, "max": 1.0, "default": 0.85, "step": 0.01, "dependencies": ["neck_seam", "top_underwear"] },
+    { "id": "weight",          "label": "Масса тела",        "description": "Общая полнота/худоба тела с анатомически согласованной деформацией мягких тканей лица, щёк, подбородка и шеи. В игре поддерживает плавное изменение (Q/E).", "category": "Body", "target": "BodyMorph", "morph_pos": "weight_pos", "morph_neg": "weight_neg", "coupled_face_morph_pos": "face_weight_pos", "coupled_face_morph_neg": "face_weight_neg", "coupled_face_scale": 1.0, "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01, "dependencies": ["neck_seam", "face_soft_tissue", "cloth_morph"] },
+    { "id": "muscle",          "label": "Мускулатура",       "description": "Объём и рельеф мускулатуры корпуса и конечностей.", "category": "Body", "target": "BodyMorph", "morph_pos": "muscle_pos", "morph_neg": "muscle_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01, "dependencies": ["neck_seam"] },
+    { "id": "shoulders",       "label": "Ширина плеч",       "description": "Ширина плечевого пояса.", "category": "Body", "target": "BodyMorph", "morph_pos": "shoulders_pos", "morph_neg": "shoulders_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01, "dependencies": ["neck_seam"] },
+    { "id": "chest",           "label": "Грудная клетка",    "description": "Объём и ширина грудной клетки.", "category": "Body", "target": "BodyMorph", "morph_pos": "chest_pos", "morph_neg": "chest_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01, "dependencies": ["neck_seam"] },
+    { "id": "waist",           "label": "Талия",             "description": "Обхват талии.", "category": "Body", "target": "BodyMorph", "morph_pos": "waist_pos", "morph_neg": "waist_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "abdomen",         "label": "Живот",             "description": "Объём живота и нижней части торса.", "category": "Body", "target": "BodyMorph", "morph_pos": "abdomen_pos", "morph_neg": "abdomen_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "hips",            "label": "Ширина таза",       "description": "Обхват и ширина бёдер/таза.", "category": "Body", "target": "BodyMorph", "morph_pos": "hips_pos", "morph_neg": "hips_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "neck",            "label": "Толщина шеи",       "description": "Обхват шеи (синхронизировано на теле и голове).", "category": "Body", "target": "BodyMorph", "morph_pos": "neck_pos", "morph_neg": "neck_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01, "dependencies": ["neck_seam"] },
+    { "id": "arms_volume",     "label": "Объём рук",         "description": "Толщина плеч и предплечий.", "category": "Body", "target": "BodyMorph", "morph_pos": "arms_volume_pos", "morph_neg": "arms_volume_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "thighs_volume",   "label": "Объём бёдер",       "description": "Толщина бёдер.", "category": "Body", "target": "BodyMorph", "morph_pos": "thighs_volume_pos", "morph_neg": "thighs_volume_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "calves_volume",   "label": "Объём икр",         "description": "Толщина голеней и икр.", "category": "Body", "target": "BodyMorph", "morph_pos": "calves_volume_pos", "morph_neg": "calves_volume_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "hands_width",     "label": "Ширина кистей",     "description": "Объём кистей и запястий.", "category": "Body", "target": "BodyMorph", "morph_pos": "hands_width_pos", "morph_neg": "hands_width_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "eyes_spacing",     "label": "Расстояние между глазами", "description": "Ближе или дальше друг от друга.", "category": "FaceEyes", "target": "FaceMorph", "morph_pos": "eyes_spacing_pos", "morph_neg": "eyes_spacing_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "eye_opening",      "label": "Разрез / раскрытие глаз",  "description": "Узкий прищур или широко раскрытые веки.", "category": "FaceEyes", "target": "FaceMorph", "morph_pos": "eye_opening_pos", "morph_neg": "eye_opening_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "eye_outer_corner", "label": "Внешний уголок глаз",      "description": "Наклон внешних уголков глаз вверх или вниз.", "category": "FaceEyes", "target": "FaceMorph", "morph_pos": "eye_outer_corner_pos", "morph_neg": "eye_outer_corner_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "brows",      "label": "Высота бровей", "description": "Положение надбровной дуги выше или ниже.", "category": "FaceBrows", "target": "FaceMorph", "morph_pos": "brows_pos", "morph_neg": "brows_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "brow_angle", "label": "Наклон бровей", "description": "Хмурый или удивлённый наклон бровей.", "category": "FaceBrows", "target": "FaceMorph", "morph_pos": "brow_angle_pos", "morph_neg": "brow_angle_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "nose_width",  "label": "Ширина носа",   "description": "Ширина крыльев носа.", "category": "FaceNose", "target": "FaceMorph", "morph_pos": "nose_width_pos", "morph_neg": "nose_width_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "nose_depth",  "label": "Выступ носа",   "description": "Длина/выступ носа в профиль.", "category": "FaceNose", "target": "FaceMorph", "morph_pos": "nose_depth_pos", "morph_neg": "nose_depth_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "nose_tip",    "label": "Кончик носа",   "description": "Приподнятый или опущенный кончик носа.", "category": "FaceNose", "target": "FaceMorph", "morph_pos": "nose_tip_pos", "morph_neg": "nose_tip_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "nose_bridge", "label": "Переносица",    "description": "Высота и горбинка переносицы.", "category": "FaceNose", "target": "FaceMorph", "morph_pos": "nose_bridge_pos", "morph_neg": "nose_bridge_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "mouth_width",   "label": "Ширина рта",   "description": "Ширина линии губ.", "category": "FaceMouth", "target": "FaceMorph", "morph_pos": "mouth_width_pos", "morph_neg": "mouth_width_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "lips",          "label": "Полнота губ",  "description": "Тонкие или пухлые губы.", "category": "FaceMouth", "target": "FaceMorph", "morph_pos": "lips_pos", "morph_neg": "lips_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "mouth_corners", "label": "Уголки рта",   "description": "Уголки губ приподняты или опущены.", "category": "FaceMouth", "target": "FaceMorph", "morph_pos": "mouth_corners_pos", "morph_neg": "mouth_corners_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "jaw",         "label": "Ширина челюсти",     "description": "Узкая или массивная нижняя челюсть.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "jaw_pos", "morph_neg": "jaw_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "chin",        "label": "Ширина подбородка",  "description": "Острый или широкий подбородок.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "chin_pos", "morph_neg": "chin_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "chin_height", "label": "Высота подбородка",  "description": "Длина нижней трети лица.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "chin_height_pos", "morph_neg": "chin_height_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "chin_depth",  "label": "Выступ подбородка",  "description": "Выдвинутый или скошенный подбородок в профиль.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "chin_depth_pos", "morph_neg": "chin_depth_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "cheekbones",  "label": "Скулы",              "description": "Выраженность и ширина скул.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "cheekbones_pos", "morph_neg": "cheekbones_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "forehead",    "label": "Лоб",                "description": "Высота и наклон лба.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "forehead_pos", "morph_neg": "forehead_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "ears",        "label": "Уши",                "description": "Размер и оттопыренность ушей.", "category": "FaceContour", "target": "FaceMorph", "morph_pos": "ears_pos", "morph_neg": "ears_neg", "min": -1.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "hair_melanin",   "label": "Темнота волос (меланин)", "description": "От светло-русого (0.15) до угольно-чёрного (0.98).", "category": "HairColor", "target": "HairMaterial", "min": 0.10, "max": 1.00, "default": 0.72, "step": 0.01 },
+    { "id": "hair_redness",   "label": "Рыжина волос",            "description": "Тёплый медный / рыжий пигмент волос.", "category": "HairColor", "target": "HairMaterial", "min": 0.00, "max": 1.00, "default": 0.25, "step": 0.01 },
+    { "id": "hair_white",     "label": "Седина волос",            "description": "Доля седых/белых волос (0 = нет, 1 = полностью седой).", "category": "HairColor", "target": "HairMaterial", "min": 0.00, "max": 1.00, "default": 0.00, "step": 0.01 },
+    { "id": "hair_roughness", "label": "Матовость волос",         "description": "Шероховатость прядей (ниже — больше блеска).", "category": "HairColor", "target": "HairMaterial", "min": 0.15, "max": 0.85, "default": 0.40, "step": 0.01 },
+
+    { "id": "facial_hair_melanin", "label": "Темнота бороды и усов", "category": "FacialHairColor", "target": "HairMaterial", "min": 0.1, "max": 1.0, "default": 0.72, "step": 0.01 },
+    { "id": "facial_hair_redness", "label": "Рыжина бороды и усов", "category": "FacialHairColor", "target": "HairMaterial", "min": 0.0, "max": 1.0, "default": 0.25, "step": 0.01 },
+    { "id": "facial_hair_white", "label": "Седина бороды и усов", "category": "FacialHairColor", "target": "HairMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "eyebrows_melanin", "label": "Темнота бровей", "category": "EyebrowColor", "target": "HairMaterial", "min": 0.1, "max": 1.0, "default": 0.72, "step": 0.01 },
+    { "id": "eyebrows_redness", "label": "Рыжина бровей", "category": "EyebrowColor", "target": "HairMaterial", "min": 0.0, "max": 1.0, "default": 0.25, "step": 0.01 },
+    { "id": "eyebrows_white", "label": "Седина бровей", "category": "EyebrowColor", "target": "HairMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+
+    { "id": "eye_hue",   "label": "Оттенок радужки (Hue)",    "description": "Тон радужки MetaHuman: ~0.14 голубые/серые, ~0.34 зелёные, ~0.55 карие/янтарные.", "category": "EyeColor", "target": "EyeMaterial", "min": 0.00, "max": 1.00, "default": 0.55, "step": 0.01 },
+    { "id": "eye_value", "label": "Яркость радужки (Value)",  "description": "Светлота радужки от тёмных до ярких светлых глаз.", "category": "EyeColor", "target": "EyeMaterial", "min": 0.08, "max": 0.85, "default": 0.34, "step": 0.01 },
+    { "id": "eye_right_hue", "label": "Оттенок правой радужки", "category": "RightEyeColor", "target": "EyeMaterial", "min": 0.0, "max": 1.0, "default": 0.55, "step": 0.01 },
+    { "id": "eye_right_value", "label": "Яркость правой радужки", "category": "RightEyeColor", "target": "EyeMaterial", "min": 0.08, "max": 0.85, "default": 0.34, "step": 0.01 },
+
+    { "id": "eye_left_iris_size", "label": "Левый глаз · размер радужки", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.145, "max": 0.185, "default": 0.165, "step": 0.001, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Cornea Size" },
+    { "id": "eye_left_iris_scale", "label": "Левый глаз · масштаб рисунка радужки", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.8, "max": 1.2, "default": 1.0, "step": 0.01, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Iris Scale" },
+    { "id": "eye_left_pupil_dilation", "label": "Левый глаз · размер зрачка", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.5, "max": 1.25, "default": 0.95, "step": 0.01, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Pupil Dilation" },
+    { "id": "eye_left_iris_saturation", "label": "Левый глаз · насыщенность радужки", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 2.0, "default": 1.7, "step": 0.01, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Iris Global Saturation" },
+    { "id": "eye_left_sclera_redness", "label": "Левый глаз · область покраснения склеры", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 0.6, "default": 0.17, "step": 0.01, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Sclera Irritation Area Size" },
+    { "id": "eye_left_sclera_veins", "label": "Левый глаз · выраженность сосудов склеры", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Sclera Irritation Veins Opacity" },
+    { "id": "eye_left_sclera_yellowing", "label": "Левый глаз · желтизна склеры", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "eye_left_cloudiness", "label": "Левый глаз · помутнение", "category": "LeftEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 2.0, "default": 0.0, "step": 0.01, "eye_material_slot": "eyeLeft_shader_shader", "material_scalar": "Cloudy Eye Intensity" },
+
+    { "id": "eye_right_iris_size", "label": "Правый глаз · размер радужки", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.145, "max": 0.185, "default": 0.165, "step": 0.001, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Cornea Size" },
+    { "id": "eye_right_iris_scale", "label": "Правый глаз · масштаб рисунка радужки", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.8, "max": 1.2, "default": 1.0, "step": 0.01, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Iris Scale" },
+    { "id": "eye_right_pupil_dilation", "label": "Правый глаз · размер зрачка", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.5, "max": 1.25, "default": 0.95, "step": 0.01, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Pupil Dilation" },
+    { "id": "eye_right_iris_saturation", "label": "Правый глаз · насыщенность радужки", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 2.0, "default": 1.7, "step": 0.01, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Iris Global Saturation" },
+    { "id": "eye_right_sclera_redness", "label": "Правый глаз · область покраснения склеры", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 0.6, "default": 0.17, "step": 0.01, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Sclera Irritation Area Size" },
+    { "id": "eye_right_sclera_veins", "label": "Правый глаз · выраженность сосудов склеры", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Sclera Irritation Veins Opacity" },
+    { "id": "eye_right_sclera_yellowing", "label": "Правый глаз · желтизна склеры", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01 },
+    { "id": "eye_right_cloudiness", "label": "Правый глаз · помутнение", "category": "RightEyeDetails", "target": "EyeMaterial", "min": 0.0, "max": 2.0, "default": 0.0, "step": 0.01, "eye_material_slot": "eyeRight_shader_shader", "material_scalar": "Cloudy Eye Intensity" },
+
+    { "id": "skin_roughness", "label": "Кожа · матовость", "description": "Смещение общей шероховатости кожи лица и тела.", "category": "Skin", "target": "SkinMaterial", "min": -0.15, "max": 0.15, "default": 0.0, "step": 0.01, "material_scalar": "Roughness Global Offset", "material_switch": "Use Global Adjustments" },
+    { "id": "skin_micro_normal", "label": "Кожа · микрорельеф", "description": "Усиливает мелкий рельеф кожи лица и тела.", "category": "Skin", "target": "SkinMaterial", "min": 0.0, "max": 0.30, "default": 0.0, "step": 0.01, "material_scalar": "Micro Skin Normal Strength", "material_switch": "Use Micro Skin Details" },
+    { "id": "skin_micro_cavity", "label": "Кожа · блики в порах", "description": "Меняет отражение света в микрорельефе кожи лица и тела.", "category": "Skin", "target": "SkinMaterial", "min": -0.25, "max": 0.25, "default": 0.0, "step": 0.01, "material_scalar": "Micro Skin Cavity Specular Multiply", "material_switch": "Use Micro Skin Details" },
+    { "id": "skin_freckles", "label": "Лицо · веснушки", "description": "Усиливает рисунок веснушек поверх выбранного варианта кожи лица.", "category": "Skin", "target": "FaceSkinMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01, "material_scalar": "FrecklesStrength", "material_switch": "Use Freckles" },
+    { "id": "skin_wetness", "label": "Лицо · влажный блеск", "description": "Усиливает блеск в областях штатной маски влажности лица.", "category": "Skin", "target": "FaceSkinMaterial", "min": 0.0, "max": 0.15, "default": 0.0, "step": 0.01, "material_scalar": "Wet Roughness Value", "material_scalar_scale": -1.0, "material_switch": "Use Wet" },
+
+    { "id": "teeth_yellowing", "label": "Зубы · тёплый оттенок", "category": "Teeth", "target": "TeethMaterial", "min": 0.0, "max": 1.0, "default": 0.0, "step": 0.01, "material_slot": "teeth_shader_shader", "material_vector": "Teeth Basecolor Multiply" },
+    { "id": "teeth_wear", "label": "Зубы · матовость эмали", "category": "Teeth", "target": "TeethMaterial", "min": 0.0, "max": 0.16, "default": 0.0, "step": 0.01, "material_slot": "teeth_shader_shader", "material_scalar": "Teeth Roughness" }
+  ],
+  "presets": [
+    {
+      "id": "tor", "label": "Тор", "gender": "male",
+      "face_bases": { "iron": 0.9, "ash": 0.1 },
+      "slots": { "skin": "fair", "hair": "layered_mid", "beard": "full_long", "mustache": "full", "eyebrows": "thick", "eyelashes": "fine" },
+      "scalars": { "height": 0.15, "body_sex": 0.90, "weight": 0.55, "muscle": 0.60, "shoulders": 0.35, "hair_melanin": 0.28, "hair_redness": 0.48, "hair_white": 0.0, "eye_hue": 0.14, "eye_value": 0.58 }
+    },
+    {
+      "id": "oswin", "label": "Освин", "gender": "male",
+      "face_bases": { "ash": 1.0 },
+      "slots": { "skin": "weathered", "hair": "recede_messy", "beard": "stubble_med", "mustache": "stubble", "eyebrows": "unruly", "eyelashes": "fine" },
+      "scalars": { "height": 0.05, "body_sex": 0.80, "weight": -0.25, "muscle": 0.10, "forehead": 0.25, "hair_melanin": 0.45, "hair_redness": 0.12, "hair_white": 0.78, "eye_hue": 0.20, "eye_value": 0.52 }
+    },
+    {
+      "id": "samir", "label": "Самир", "gender": "male",
+      "face_bases": { "cedar": 1.0 },
+      "slots": { "skin": "dark", "hair": "afro_curly", "beard": "full_short", "mustache": "stubble", "eyebrows": "natural", "eyelashes": "fine" },
+      "scalars": { "height": 0.10, "body_sex": 0.85, "weight": 0.10, "muscle": 0.45, "jaw": -0.20, "hair_melanin": 0.95, "hair_redness": 0.08, "hair_white": 0.0, "eye_hue": 0.58, "eye_value": 0.18 }
+    },
+    {
+      "id": "kenan", "label": "Кенан", "gender": "male",
+      "face_bases": { "reed": 0.92, "iron": 0.08 },
+      "slots": { "skin": "olive", "hair": "low_ponytail", "beard": "goatee_scraggly", "mustache": "messy", "eyebrows": "natural", "eyelashes": "fine" },
+      "scalars": { "height": 0.0, "body_sex": 0.70, "weight": -0.10, "muscle": 0.30, "brow_angle": -0.22, "hair_melanin": 0.92, "hair_redness": 0.10, "hair_white": 0.0, "eye_hue": 0.55, "eye_value": 0.22 }
+    },
+    {
+      "id": "elin", "label": "Элин", "gender": "female",
+      "face_bases": { "lark": 1.0 },
+      "slots": { "skin": "freckles", "hair": "low_ponytail", "beard": "none", "mustache": "none", "eyebrows": "slight_arch", "eyelashes": "slight_curl" },
+      "scalars": { "height": -0.15, "body_sex": -0.95, "weight": -0.35, "muscle": -0.20, "waist": -0.35, "hips": 0.25, "hair_melanin": 0.24, "hair_redness": 0.55, "hair_white": 0.0, "eye_hue": 0.34, "eye_value": 0.54 }
+    },
+    {
+      "id": "maura", "label": "Маура", "gender": "female",
+      "face_bases": { "rowan": 0.94, "lark": 0.06 },
+      "slots": { "skin": "brown", "hair": "twisted_braids", "beard": "none", "mustache": "none", "eyebrows": "fine", "eyelashes": "slight_curl" },
+      "scalars": { "height": -0.08, "body_sex": -0.85, "weight": 0.25, "muscle": -0.10, "hips": 0.40, "nose_bridge": 0.22, "hair_melanin": 0.85, "hair_redness": 0.14, "hair_white": 0.32, "eye_hue": 0.50, "eye_value": 0.28 }
+    }
+  ]
+}
